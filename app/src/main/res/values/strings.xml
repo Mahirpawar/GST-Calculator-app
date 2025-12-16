@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">18% GST Calculator</string>
+    <string name="textview"><b>Amount Without GST :</b></string>
+    <string name="textview1"><b>Amount With GST :</b></string>
+    <string name="textview2"><b>GST Amount :</b></string>
+    <string name="gst_calculator">GST Calculator</string>
+    <string name="amount"> AMOUNT</string>
+    <string name="final_amount">FINAL AMOUNT</string>
+    <string name="cgst"><b>CGST :</b></string>
+    <string name="gst_amount">18% GST</string>
+    <string name="SGST"><b>SGST :</b></string>
+    <string name="cgstop"></string>
+    <string name="sgstop"></string>
+    <string name="clear">Clear</string>
+</resources>
